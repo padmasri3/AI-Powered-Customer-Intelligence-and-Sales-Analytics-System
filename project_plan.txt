@@ -1,0 +1,17 @@
+Project Title:
+AI-Powered Customer Intelligence & Sales Analytics System
+
+Main Modules:
+1. Customer Analytics
+2. Sales Analytics
+3. Customer Churn Prediction
+4. SQL Database Integration
+5. Power BI Dashboard
+
+Technology Stack:
+- Python
+- SQL
+- Power BI
+- Machine Learning
+- Pandas
+- Scikit-learn
